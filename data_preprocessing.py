@@ -1,25 +1,20 @@
+import pandas as pd
 
-# YUVA Internship - Week 1
-# Python for Machine Learning and Data Preprocessing
+# Load the dataset
+df = pd.read_csv("student_data.csv")
 
-print("Welcome to my YUVA Internship Project!")
+# Display the dataset
+print("Original Dataset:")
+print(df)
 
-print("---------------------------------------")
+# Display dataset information
+print("\nDataset Shape:")
+print(df.shape)
 
-print("Topic: Python for Machine Learning")
+# Check missing values
+print("\nMissing Values:")
+print(df.isnull().sum())
 
-print("Learning: Data Preprocessing")
-
-print("---------------------------------------")
-
-# My first variables
-
-internship = "YUVA"
-week = 1
-programming_language = "Python"
-
-print("Internship:", internship)
-print("Week:", week)
-print("Programming Language:", programming_language)
-
-print("I am beginning my Machine Learning journey!")
+# Check duplicate records
+print("\nDuplicate Records:")
+print(df.duplicated())

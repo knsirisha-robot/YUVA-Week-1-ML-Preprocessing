@@ -30,7 +30,7 @@ print(df)
 
 # STEP 4: Remove duplicate records
 df = df.drop_duplicates(
-    subset=["Age", "Study_Hours", "Attendance", "City", "Marks"]
+    subset=[...]
 )
 
 print("\nDataset after removing duplicates:")

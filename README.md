@@ -1,38 +1,85 @@
-# YUVA-Week-1-ML-Preprocessing
-My Week 1 learning and practical work on Python for Machine Learning and Data Preprocessing.
-
 # YUVA Internship – Week 1
 ## Python for Machine Learning and Data Preprocessing
 
-### About This Project
-This repository is being developed as part of my Week 1 learning activities for the YUVA internship.
+### 1. Project Overview
+This project is part of my Week 1 YUVA internship task. The objective is to understand the fundamentals of Python for Machine Learning and learn how to prepare raw datasets for analysis and machine learning applications.
 
-The focus of this week is understanding the fundamentals of Python for Machine Learning and learning how to prepare datasets for analysis and machine learning applications.
+I created and processed a sample student performance dataset using Python, Pandas, NumPy and Scikit-learn.
 
-### Learning Objectives
-- Understand the basic concepts of Machine Learning.
-- Learn the fundamentals of NumPy and Pandas.
-- Understand how to load and explore datasets.
-- Learn to identify and handle missing values.
-- Understand duplicate removal and data cleaning.
-- Learn categorical data encoding.
-- Understand feature selection and scaling.
-- Explore Exploratory Data Analysis (EDA).
+### 2. Dataset Description
+The sample dataset contains student information, including:
+- Student
+- Age
+- Study Hours
+- Attendance
+- City
+- Marks
 
-### Tools and Technologies
+The original dataset contained missing values and a duplicate record.
+
+### 3. Data Preprocessing Steps
+
+**Step 1: Loading the dataset**
+- Loaded the CSV dataset using Pandas.
+- Examined its rows, columns and structure.
+
+**Step 2: Handling missing values**
+- Identified missing values using `isnull()`.
+- Filled missing numerical values using the mean.
+
+**Step 3: Removing duplicates**
+- Identified duplicate records using `duplicated()`.
+- Removed duplicate rows using `drop_duplicates()`.
+
+**Step 4: Categorical Encoding**
+- Converted the City column into numerical columns using one-hot encoding.
+- Used Pandas `get_dummies()`.
+
+**Step 5: Normalization**
+- Applied MinMaxScaler to Age, Study Hours and Attendance.
+- Scaled these numerical features to a common range of 0 to 1.
+
+### 4. Exploratory Data Analysis (EDA)
+Performed basic statistical analysis using Pandas.
+
+Results:
+- Average Marks: 72
+- Highest Marks: 95
+- Examined relationships between Study Hours, Attendance and Marks using correlation.
+
+### 5. Final Output
+The processed dataset was exported as:
+
+`student_data_cleaned.csv`
+
+The final dataset contains 5 records after removing the duplicate row and includes the encoded and normalized features.
+
+### 6. Tools and Libraries Used
 - Python
-- NumPy
 - Pandas
-- Matplotlib
+- NumPy
+- Scikit-learn
+- Google Colab
+- GitHub
 
-### Planned Project Contents
-- Python programs for data preprocessing.
-- A sample dataset.
-- A cleaned and processed dataset.
-- Notes explaining the techniques used.
+### 7. What I Learned
+Through this project, I learned how to:
+- Understand datasets and their structure.
+- Identify and handle missing values.
+- Detect and remove duplicate records.
+- Convert categorical data into numerical data.
+- Normalize numerical features.
+- Perform basic exploratory data analysis.
+- Export processed datasets as CSV files.
+- Maintain and document a coding project using GitHub.
 
-### Learning Status
-This project is currently under development. The code, datasets and practical results will be added as I progress through the Week 1 learning activities.
+### 8. Project Files
+- `data_preprocessing.py` – Python program.
+- `student_data.csv` – Original sample dataset.
+- `student_data_cleaned.csv` – Processed dataset.
+- `README.md` – Project documentation.
 
-### Internship
-YUVA Internship – Week 1
+### 9. Conclusion
+This project helped me understand the importance of data preprocessing in Machine Learning. I gained practical experience in using Python libraries to clean, transform and analyse a dataset. It also introduced me to maintaining a technical project using GitHub.
+
+This is my first practical step towards learning Machine Learning and data science.

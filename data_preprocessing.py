@@ -29,7 +29,9 @@ print("\nDataset after handling missing values:")
 print(df)
 
 # STEP 4: Remove duplicate records
-df = df.drop_duplicates()
+df = df.drop_duplicates(
+    subset=["Age", "Study_Hours", "Attendance", "City", "Marks"]
+)
 
 print("\nDataset after removing duplicates:")
 print(df)

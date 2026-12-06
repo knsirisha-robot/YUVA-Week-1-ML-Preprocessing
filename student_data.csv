@@ -1,0 +1,7 @@
+Student,Age,Study_Hours,Attendance,City,Marks
+A,18,2,60,Bengaluru,45
+B,19,4,75,Mysuru,65
+C,,6,85,Delhi,80
+D,20,8,95,Bengaluru,95
+E,19,5,,Mysuru,75
+F,19,4,75,Mysuru,65
